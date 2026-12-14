@@ -1,6 +1,6 @@
 # App Name History
 
-GlamGear (GlamGear) Admin Web App
+GlamGear Admin Web App
 
 # Important Note:
 
