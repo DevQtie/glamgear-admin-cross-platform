@@ -1,6 +1,6 @@
 # App Name History
 
-Raquel GlamGear (GlamGear) Admin Web App
+GlamGear (GlamGear) Admin Web App
 
 # Important Note:
 
